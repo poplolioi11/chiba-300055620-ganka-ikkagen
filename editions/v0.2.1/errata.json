@@ -1,0 +1,52 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25431350",
+  "concept_doi": "10.5281/zenodo.25431047",
+  "base_archive_sha256": "42de2f390c074bbfa95a75ed7b583cbf33c9dee3a693e40fbceea2845ce1dfee",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 56,
+      "unit": "056R01",
+      "start": 2,
+      "end": 3,
+      "before": "樣",
+      "after": "様",
+      "decision": "採用",
+      "reason": "汁下右側從羊，下面為小形。",
+      "source_image_sha256": "38f2899d7dbf6bb451f4a8ddd98ad4ec2519a5135fceaf84b4e54ba242639ae6",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055620/v4/CBUL/CBUL-11234/CBUL-11234-00055.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3626,
+        532,
+        3818,
+        2640
+      ],
+      "bbox_image_sha256": "38f2899d7dbf6bb451f4a8ddd98ad4ec2519a5135fceaf84b4e54ba242639ae6"
+    },
+    {
+      "id": "C002",
+      "frame": 56,
+      "unit": "056R01",
+      "start": 11,
+      "end": 12,
+      "before": "樣",
+      "after": "様",
+      "decision": "採用",
+      "reason": "水下同見羊下小形。",
+      "source_image_sha256": "38f2899d7dbf6bb451f4a8ddd98ad4ec2519a5135fceaf84b4e54ba242639ae6",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055620/v4/CBUL/CBUL-11234/CBUL-11234-00055.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3626,
+        532,
+        3818,
+        2640
+      ],
+      "bbox_image_sha256": "38f2899d7dbf6bb451f4a8ddd98ad4ec2519a5135fceaf84b4e54ba242639ae6"
+    }
+  ]
+}
